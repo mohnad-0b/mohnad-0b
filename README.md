@@ -10,7 +10,6 @@
 
 **-** &nbsp; I'm a **computer engineer** and a **field engineer** at [**Augur Security**](https://augursecurity.com) — working across the MEA region.<br>
 **-** &nbsp; My world lives around **automation · SOAR · DevOps · application security** — the glue between tools, playbooks, and breaking web apps to secure them.<br>
-**-** &nbsp; I run security labs & training at [**@mbanat-training**](https://github.com/mbanat-training), and share some of it on [**YouTube**](https://www.youtube.com/c/mohnadbanat/).<br>
 **-** &nbsp; Off the clock, I'm a gamer — which is why there's a little game hidden below.<br>
 **-** &nbsp; Amman, Jordan
 
@@ -36,7 +35,7 @@
 
 ---
 
-<p align="center"><sub>🕹️ &nbsp; didn't find what you were looking for? &nbsp; take a break 👇</sub></p>
+<h3 align="center">🕹️ &nbsp; didn't find what you were looking for? &nbsp; take a break 👇</h3>
 
 <p align="center">
   <a href="https://mohnad-0b.github.io/static/tetris/" title="play tetris">
