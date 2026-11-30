@@ -4,7 +4,7 @@
   Game hosted at:    https://mohnad-0b.github.io/static/tetris/
 -->
 
-<img src="https://raw.githubusercontent.com/mohnad-0b/mohnad-0b/main/assets/banner.svg" width="100%" alt="Mohannad Banat" />
+<img src="assets/banner.svg" width="100%" alt="Mohannad Banat" />
 
 <br>
 
@@ -40,7 +40,7 @@
 
 <p align="center">
   <a href="https://mohnad-0b.github.io/static/tetris/" title="play tetris">
-    <img src="https://raw.githubusercontent.com/mohnad-0b/mohnad-0b/main/assets/tetris.svg" width="240" alt="tetris" />
+    <img src="assets/tetris.svg" width="240" alt="tetris" />
   </a>
 </p>
 
