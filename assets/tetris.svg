@@ -1,0 +1,119 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" viewBox="0 0 300 470" fill="none" role="img" aria-label="Self-playing Tetris animation">
+  <defs>
+    <clipPath id="board"><rect x="0" y="0" width="240" height="384" rx="4"/></clipPath>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1a1b27"/>
+      <stop offset="1" stop-color="#16161e"/>
+    </linearGradient>
+  </defs>
+
+  <!-- background -->
+  <rect x="0" y="0" width="300" height="470" rx="14" fill="url(#bg)" stroke="#2a2e42" stroke-width="1"/>
+
+  <!-- title -->
+  <text x="150" y="40" text-anchor="middle" font-family="'Fira Code',Consolas,monospace" font-size="26" font-weight="700" fill="#7aa2f7" letter-spacing="6">TETRIS</text>
+  <text x="150" y="58" text-anchor="middle" font-family="'Fira Code',Consolas,monospace" font-size="9" fill="#565f89" letter-spacing="1">// auto-play · pure SVG · no JavaScript</text>
+
+  <!-- board frame -->
+  <rect x="29" y="68" width="242" height="386" rx="6" fill="#13131a" stroke="#414868" stroke-width="1.5"/>
+
+  <g transform="translate(30,70)">
+    <!-- grid -->
+    <g stroke="#24283b" stroke-width="1">
+      <line x1="24" y1="0" x2="24" y2="384"/><line x1="48" y1="0" x2="48" y2="384"/>
+      <line x1="72" y1="0" x2="72" y2="384"/><line x1="96" y1="0" x2="96" y2="384"/>
+      <line x1="120" y1="0" x2="120" y2="384"/><line x1="144" y1="0" x2="144" y2="384"/>
+      <line x1="168" y1="0" x2="168" y2="384"/><line x1="192" y1="0" x2="192" y2="384"/>
+      <line x1="216" y1="0" x2="216" y2="384"/>
+      <line x1="0" y1="24" x2="240" y2="24"/><line x1="0" y1="48" x2="240" y2="48"/>
+      <line x1="0" y1="72" x2="240" y2="72"/><line x1="0" y1="96" x2="240" y2="96"/>
+      <line x1="0" y1="120" x2="240" y2="120"/><line x1="0" y1="144" x2="240" y2="144"/>
+      <line x1="0" y1="168" x2="240" y2="168"/><line x1="0" y1="192" x2="240" y2="192"/>
+      <line x1="0" y1="216" x2="240" y2="216"/><line x1="0" y1="240" x2="240" y2="240"/>
+      <line x1="0" y1="264" x2="240" y2="264"/><line x1="0" y1="288" x2="240" y2="288"/>
+      <line x1="0" y1="312" x2="240" y2="312"/><line x1="0" y1="336" x2="240" y2="336"/>
+      <line x1="0" y1="360" x2="240" y2="360"/>
+    </g>
+
+    <g clip-path="url(#board)">
+      <!-- P1 : J (blue) -->
+      <g opacity="0">
+        <rect x="1"  y="361" width="22" height="22" rx="4" fill="#7aa2f7"/>
+        <rect x="25" y="361" width="22" height="22" rx="4" fill="#7aa2f7"/>
+        <rect x="25" y="337" width="22" height="22" rx="4" fill="#7aa2f7"/>
+        <rect x="25" y="313" width="22" height="22" rx="4" fill="#7aa2f7"/>
+        <animateTransform attributeName="transform" type="translate" dur="15s" repeatCount="indefinite"
+          values="0 -384; 0 -384; 0 0; 0 0" keyTimes="0; 0.020; 0.133; 1"/>
+        <animate attributeName="opacity" dur="15s" repeatCount="indefinite"
+          values="0;0;1;1;0;0" keyTimes="0; 0.019; 0.020; 0.840; 0.920; 1"/>
+      </g>
+
+      <!-- P2 : O (yellow) -->
+      <g opacity="0">
+        <rect x="49" y="337" width="22" height="22" rx="4" fill="#e0af68"/>
+        <rect x="73" y="337" width="22" height="22" rx="4" fill="#e0af68"/>
+        <rect x="49" y="361" width="22" height="22" rx="4" fill="#e0af68"/>
+        <rect x="73" y="361" width="22" height="22" rx="4" fill="#e0af68"/>
+        <animateTransform attributeName="transform" type="translate" dur="15s" repeatCount="indefinite"
+          values="0 -384; 0 -384; 0 0; 0 0" keyTimes="0; 0.133; 0.233; 1"/>
+        <animate attributeName="opacity" dur="15s" repeatCount="indefinite"
+          values="0;0;1;1;0;0" keyTimes="0; 0.132; 0.133; 0.840; 0.920; 1"/>
+      </g>
+
+      <!-- P3 : L (orange) -->
+      <g opacity="0">
+        <rect x="97"  y="361" width="22" height="22" rx="4" fill="#ff9e64"/>
+        <rect x="121" y="361" width="22" height="22" rx="4" fill="#ff9e64"/>
+        <rect x="97"  y="337" width="22" height="22" rx="4" fill="#ff9e64"/>
+        <rect x="97"  y="313" width="22" height="22" rx="4" fill="#ff9e64"/>
+        <animateTransform attributeName="transform" type="translate" dur="15s" repeatCount="indefinite"
+          values="0 -384; 0 -384; 0 0; 0 0" keyTimes="0; 0.233; 0.333; 1"/>
+        <animate attributeName="opacity" dur="15s" repeatCount="indefinite"
+          values="0;0;1;1;0;0" keyTimes="0; 0.232; 0.233; 0.840; 0.920; 1"/>
+      </g>
+
+      <!-- P4 : S (green) -->
+      <g opacity="0">
+        <rect x="121" y="337" width="22" height="22" rx="4" fill="#9ece6a"/>
+        <rect x="145" y="337" width="22" height="22" rx="4" fill="#9ece6a"/>
+        <rect x="145" y="361" width="22" height="22" rx="4" fill="#9ece6a"/>
+        <rect x="169" y="361" width="22" height="22" rx="4" fill="#9ece6a"/>
+        <animateTransform attributeName="transform" type="translate" dur="15s" repeatCount="indefinite"
+          values="0 -384; 0 -384; 0 0; 0 0" keyTimes="0; 0.333; 0.447; 1"/>
+        <animate attributeName="opacity" dur="15s" repeatCount="indefinite"
+          values="0;0;1;1;0;0" keyTimes="0; 0.332; 0.333; 0.840; 0.920; 1"/>
+      </g>
+
+      <!-- P5 : O (yellow) -->
+      <g opacity="0">
+        <rect x="193" y="337" width="22" height="22" rx="4" fill="#e0af68"/>
+        <rect x="217" y="337" width="22" height="22" rx="4" fill="#e0af68"/>
+        <rect x="193" y="361" width="22" height="22" rx="4" fill="#e0af68"/>
+        <rect x="217" y="361" width="22" height="22" rx="4" fill="#e0af68"/>
+        <animateTransform attributeName="transform" type="translate" dur="15s" repeatCount="indefinite"
+          values="0 -384; 0 -384; 0 0; 0 0" keyTimes="0; 0.447; 0.547; 1"/>
+        <animate attributeName="opacity" dur="15s" repeatCount="indefinite"
+          values="0;0;1;1;0;0" keyTimes="0; 0.446; 0.447; 0.840; 0.920; 1"/>
+      </g>
+
+      <!-- P6 : Z (red) -->
+      <g opacity="0">
+        <rect x="145" y="313" width="22" height="22" rx="4" fill="#f7768e"/>
+        <rect x="169" y="313" width="22" height="22" rx="4" fill="#f7768e"/>
+        <rect x="169" y="289" width="22" height="22" rx="4" fill="#f7768e"/>
+        <rect x="193" y="289" width="22" height="22" rx="4" fill="#f7768e"/>
+        <animateTransform attributeName="transform" type="translate" dur="15s" repeatCount="indefinite"
+          values="0 -384; 0 -384; 0 0; 0 0" keyTimes="0; 0.547; 0.653; 1"/>
+        <animate attributeName="opacity" dur="15s" repeatCount="indefinite"
+          values="0;0;1;1;0;0" keyTimes="0; 0.546; 0.547; 0.840; 0.920; 1"/>
+      </g>
+
+      <!-- line-clear flash on bottom row -->
+      <rect x="1" y="361" width="238" height="22" rx="4" fill="#ffffff" opacity="0">
+        <animate attributeName="opacity" dur="15s" repeatCount="indefinite"
+          values="0;0;0.9;0.1;0.9;0.1;0.9;0;0"
+          keyTimes="0; 0.767; 0.783; 0.800; 0.816; 0.828; 0.836; 0.845; 1"/>
+      </rect>
+    </g>
+  </g>
+</svg>
