@@ -5,11 +5,11 @@
   Game hosted at: https://mohnad-0b.github.io/static/tetris/
 -->
 
-<img src="assets/banner.svg" width="100%" alt="Mohannad Banat" />
+<img src="assets/banner.svg" width="80%" alt="Mohannad Banat" />
 
 <br>
 
-<img src="assets/about.svg" width="100%" alt="about" />
+<img src="assets/about.svg" width="80%" alt="about" />
 
 <br>
 
@@ -81,7 +81,7 @@
 
 <p align="center">
   <a href="https://mohnad-0b.github.io/static/tetris/" title="play tetris">
-    <img src="assets/tetris.svg" width="240" alt="tetris" />
+    <img src="assets/tetris.svg" width="500" alt="tetris" />
   </a>
 </p>
 
