@@ -13,8 +13,8 @@
 
 <br>
 
-<!-- 👇 your character art floats on the side. Save your image as assets/anime.png -->
-<img align="right" width="165" src="assets/anime.png" alt="" />
+<!-- 👇 your character art floats on the side. Save your image as assets/anime.png (round it as a transparent PNG for a circular look) -->
+<img align="right" width="230" src="assets/anime.png" alt="" />
 
 #### 🎖️ &nbsp; Certifications
 
